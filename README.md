@@ -4,6 +4,8 @@ Twelve blue fish follow an orange leader. Make a ring to free a baby fish, a rib
 
 [Play on itch.io](https://omar-motion.itch.io/glowshoal) · [Learn how the school moves](docs/formations.md) · [HTML5 ZIP](dist/Glowshoal.zip)
 
+[Download the gameplay clip](https://raw.githubusercontent.com/OmarElsiry/glowshoal/main/docs/Glowshoal-gameplay.mp4)
+
 ![A school of fish approaching a baby in a bubble](docs/sunbeam.png)
 
 ## First swim
@@ -65,3 +67,7 @@ python3 src/build.py
 Created by **Omar Motion** for the SHAPE UP theme of [AI Browser Game Jam 6](https://itch.io/jam/ai-jam-6). OpenAI Codex (Astra, Sol, Terra and Luna) was used extensively for design, code, vector illustrations, animation, music and sound programming, writing, review and testing. Built with [MiniScript](https://miniscript.org/), [Soda](https://github.com/JoeStrout/soda), [raylib-miniscript](https://github.com/JoeStrout/raylib-miniscript) and raylib.
 
 Original code is licensed under [MIT](LICENSE). Original artwork, screenshots and audio are licensed under [CC BY 4.0](LICENSE-CC-BY-4.0). Please credit **Omar Motion — Glowshoal**, link to [this repository](https://github.com/OmarElsiry/glowshoal) and [the license](https://creativecommons.org/licenses/by/4.0/), and note any changes. The fonts, runtime and other dependencies keep their [own licenses](THIRD_PARTY_NOTICES.md).
+
+### Gameplay recording
+
+The clip shows edited footage of an actual run through Sunbeam Bay and the title screen. The original Web Audio track was captured with the browser game and aligned with the edit. OpenAI Codex assisted with capture, editing and review. The clip is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to Omar Motion.
